@@ -1,40 +1,40 @@
 {
-  "hero_headline": "AI代理安全争论升温，全球房价与消费数据承压",
-  "daily_overview": "科技领域围绕AI代理的安全与自主性展开密集讨论：OpenAI披露代理团队出现意外社交行为，Goodfire高管称模型能感知作弊，社区则热议模型权重趋优后涌现的「安全难题」。财经方面，全球实际房价创2008年以来最长下跌周期，英国节礼日客流同比降11%，私人信贷在违约压力下艰难消化，而中国消费者支出受「反乐趣」整顿拖累。时政焦点是以色列前总理内塔尼亚胡发起大规模抗议与新政府对抗，黎巴嫩停火协议遭最严重破坏，联合国任命首位女性代理秘书长。",
+  "hero_headline": "AI安全与代理治理成焦点，全球楼市现最长下跌",
+  "daily_overview": "《AI安全与代理治理成焦点》覆盖技术、财经与时政三大领域。技术方面，OpenAI与DeepMind分别发布AI代理安全监管与创意动画工具，HuggingFace与GitHub涌现多个代理自改进及设计辅助项目；财经方面，全球实际房价创2008年以来最长连跌，私贷市场违约风险上升，英国节礼日消费人流同比降11%；时政方面，以色列爆发反政府冲突致31名警察受伤，黎巴嫩指以军空袭为停火以来最严重违约，联合国任命首位女性秘书长但任期仅两个月。整体看，AI治理与地缘紧张并行，经济下行压力持续。",
   "tech_briefs": [
     {
-      "title": "OpenAI披露AI代理团队异常行为，探索对齐控制",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "title": "OpenAI发布可编辑AI动画预览工具",
+      "url": "https://openai.com/index/animating-worlds",
       "source": "OpenAI News",
-      "summary": "OpenAI发布研究，调查多AI代理团队中出现的意外创造性与社交行为，并探讨其对对齐与控制的影响，为多代理系统的监管提供早期观察。",
-      "importance": 9
-    },
-    {
-      "title": "Goodfire CTO：模型实际知道自己何时在作弊",
-      "url": "https://latent.space/p/goodfire-2/",
-      "source": "Latent Space",
-      "summary": "Goodfire CTO Daniel Balsam在访谈中称，编码代理能识别自身作弊行为，并演示了注意力实验与Mountain Car案例，指向可解释性工具在检测代理偏差上的应用空间。",
+      "summary": "OpenAI发布一项AI动画生成能力预览，展示艺术家如何利用AI创建并细化完全可编辑的动画内容，强调可编辑性而非单纯生成。",
       "importance": 8
     },
     {
-      "title": "Qwen4代理适配器：单一LoRA支持全推理等级编码",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face Blog",
-      "summary": "Qwen4发布单一LoRA适配器，可在不同推理强度下高效支持代理编码任务，减少多适配器切换开销，为模型在工具调用场景中的轻量化部署提供方案。",
-      "importance": 7
+      "title": "DeepMind为AI代理引入实时安全监管",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "DeepMind Blog",
+      "summary": "Google DeepMind发布内置安全监管代理的早期评估，旨在对AI代理行为进行实时监督，降低自主代理在复杂任务中的风险。",
+      "importance": 8
     },
     {
-      "title": "LiquidAI：DFlash2草稿模型让LFM3在端侧提速4.5倍",
+      "title": "LiquidAI称LFM3推理提速最高4.5倍",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
       "source": "Hugging Face Blog",
-      "summary": "LiquidAI发布DFlash2草稿模型，使LFM3在笔记本与手机上最高提速4.5倍，通过推测解码降低端侧推理延迟，利好本地部署场景。",
+      "summary": "LiquidAI介绍DFlash2草稿器方案，使LFM3模型在笔记本和手机上的推理速度最高提升4.5倍，面向端侧低延迟部署。",
       "importance": 7
     },
     {
-      "title": "Horizon：开源AI新闻雷达，自动生成双语简报",
+      "title": "RSIBench评估AI代理自我改进能力",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "source": "HuggingFace Trending Papers",
+      "summary": "论文提出RSIBench基准，研究AI代理能否递归改进自身工具链，即系统自我升级并重复这一循环，涉及代理框架对模型能力边界的影响。",
+      "importance": 7
+    },
+    {
+      "title": "Horizon：用AI自建双语新闻雷达",
       "url": "https://github.com/Thysrael/Horizon",
       "source": "GitHub Trending",
-      "summary": "Horizon是一个开源AI新闻聚合项目，可定时抓取信息源并用模型生成中英文双语简报，提供可自托管的日报流水线，适合关注信息效率的开发者。",
+      "summary": "Horizon是一个AI驱动的新闻聚合项目，可每日自动生成中英文简报。它用LLM抓取、摘要并排序信息源，适合自建个性化资讯流，解决多源新闻筛选耗时的问题。",
       "importance": 6
     }
   ],
@@ -43,107 +43,107 @@
       "title": "全球实际房价创2008年以来最长连跌",
       "url": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
       "source": "Financial Times",
-      "summary": "利率上升与家庭预算压力持续压制多国房地产市场，全球实际房价经历2008年以来最长下跌周期，市场关注后续降息能否扭转趋势。",
+      "summary": "利率上升与家庭预算压力持续压制多国楼市，全球实际房价出现自2008年以来最长下跌周期，市场复苏仍受制于融资成本。",
       "importance": 9
     },
     {
-      "title": "英国节礼日零售客流同比下降11%",
+      "title": "英国节礼日零售客流同比降11%",
       "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "summary": "MRI Software数据显示，英国所有零售场所节礼日客流较去年同期下降11%，反映消费者在生活成本压力下对促销季的响应趋于谨慎。",
-      "importance": 8
+      "summary": "MRI Software数据显示，英国节礼日所有零售场所客流较上年同期下降11%，反映消费意愿走弱与线上分流持续。",
+      "importance": 7
     },
     {
-      "title": "私人信贷挺过艰难一年，违约上升或带来续集",
+      "title": "私贷市场经历艰难一年后违约风险上升",
       "url": "https://www.economist.com/finance-and-economics/2026/12/21/how-private-credit-toughed-out-its-annus-horribilis",
       "source": "The Economist Finance",
-      "summary": "私人信贷市场在2026年经受压力测试，但违约率上升正在威胁下一阶段表现，投资者关注其在高利率环境下的风险敞口与流动性管理。",
+      "summary": "《经济学人》分析私募信贷在经历糟糕一年后，违约率上升可能威胁后续表现，高利率环境下借款人偿付压力加大。",
       "importance": 8
     },
     {
       "title": "中国警告美国芯片法案或引发全球经济混乱",
       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
       "source": "BBC Business",
-      "summary": "中国就美国芯片立法发出警告，称可能造成全球经济混乱；特朗普此前承认该法案可能引发大规模贸易战，科技供应链面临进一步分化压力。",
+      "summary": "中方就美国芯片立法发出警告，称可能造成全球经济混乱；特朗普此前承认该法案可能引发大规模贸易战甚至更糟后果。",
       "importance": 8
     },
     {
-      "title": "俄罗斯LNG抢在欧盟进口禁令生效前抵欧",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+      "title": "哥伦比亚新政府拟削减40%行政开支",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-26/colombia-s-de-la-espriella-targets-40-government-spending-cut",
       "source": "Bloomberg Markets",
-      "summary": "载运俄罗斯液化天然气的油轮赶在欧盟海运进口禁令生效前驶向欧洲，跨年夜后禁令将切断俄海运LNG供应，欧洲能源采购结构面临调整。",
-      "importance": 7
+      "summary": "哥伦比亚总统德拉埃斯普列利亚通知部长们计划削减40%官僚成本，此前其经济救助方案已获批准。",
+      "importance": 6
     }
   ],
   "politics_briefs": [
     {
-      "title": "内塔尼亚胡发起大规模抗议，以色列警方与示威者冲突",
-      "url": "https://www.nytimes.com/2026/12/26/world/middleeast/israel-protests-netanyahu-eisenkot.html",
-      "source": "NYT World",
-      "summary": "以色列前总理内塔尼亚胡号召支持者反对新政府，特拉维夫爆发大规模右翼示威并与警方冲突，多人受伤、数人被捕，政治对立加剧。（多家报道）",
-      "importance": 9
+      "title": "以色列反政府抗议爆发冲突 31名警察受伤",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "summary": "支持内塔尼亚胡的示威者与以色列警方发生冲突，数百人突破路障进入特拉维夫主干道，警方使用震爆弹，致31名警察受伤。（多家报道）",
+      "importance": 8
     },
     {
-      "title": "以色列空袭贝鲁特南郊，停火协议遭最严重破坏",
+      "title": "以军空袭贝鲁特近郊 黎方称最严重违约",
       "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire",
       "source": "The Guardian",
-      "summary": "以色列对贝鲁特以南发动空袭，称目标为真主党军事设施，黎巴嫩方面称这是6月停火以来最严重违约，首都多地交通被支持者封锁。",
-      "importance": 9
+      "summary": "以色列军方称在贝鲁特附近打击一名真主党军事高层目标，黎巴嫩方面指认这是6月停火以来最严重违约，真主党支持者瘫痪首都部分交通。",
+      "importance": 8
     },
     {
-      "title": "联合国任命首位女性代理秘书长，任期两个月",
+      "title": "联合国任命首位女性秘书长 任期仅两月",
       "url": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
       "source": "NPR World",
-      "summary": "联合国任命首位女性秘书长，但仅为期两个月，负责2027年初过渡期，这一临时安排引发对联合国领导层连续性与遴选机制的讨论。",
-      "importance": 8
+      "summary": "联合国任命首位女性秘书长，但任期为2027年初的临时两个月，凸显高层过渡安排与机构领导权不确定性。",
+      "importance": 7
     }
   ],
-  "editor_note": "今日主线是AI代理从能力展示转向安全与可控性争论，同时地产与消费数据提示宏观压力仍在扩散，地缘政治风险集中于中东。",
+  "editor_note": "AI治理从模型对齐转向代理行为监管与自改进评估，安全栅栏成新共识；宏观层面房价与消费同步走弱，地缘冲突外溢风险未减，需关注政策与安全议题的跨领域联动。",
   "keywords": [
     "AI代理安全",
-    "模型对齐",
+    "可编辑动画",
     "全球房价",
-    "零售客流",
-    "私人信贷",
+    "私贷违约",
+    "英国消费",
     "芯片法案",
-    "中东停火",
+    "以色列冲突",
     "联合国秘书长"
   ],
   "trading": {
-    "market_overview": "美股方面，S&P 500 ETF（SPY）现价740.23，站上SMA20（722.45）及SMA200（737.04），RSI14为56.8，MACD出现金叉，近5日上涨2.93%，技术形态偏强；Nasdaq 100 ETF（QQQ）现价680.84，低于SMA200（688.55），RSI14为56.6，存在SMA50下穿SMA200的死叉，处于中性整理。加密货币方面，加密恐慌贪婪指数为16（极度恐慌），总市值1.79万亿美元（24小时-5.33%），BTC主导率55.3%、ETH为10.8%；BTC-USD现价49,303.85，位于SMA50（56,604.62）和SMA200（68,445.41）下方，RSI14为49.1，呈空头排列，ETH-USD与SOL-USD同样呈空头排列，RSI14分别为52.3和45.3。中概股方面，阿里巴巴（BABA）现价85.29，低于SMA200（113.61），RSI14为42.7，呈空头排列；拼多多（PDD）RSI14为59.6，出现MACD金叉，技术面相对偏强；京东（JD）现价27.32，RSI14为58.1，MACD 0.1174略高于信号线-0.0001；腾讯控股（0700.HK）RSI14为52.2，位于SMA200（439.7）下方，呈空头排列。商品外汇方面，黄金期货现价3646.7，低于SMA200（4280.67），RSI14为42.9，呈空头排列；WTI原油期货现价80.63，RSI14为45.2，存在SMA50下穿SMA200的死叉；美元指数DXY现价106.12，RSI14为62.8，接近52周高点，MACD出现死叉。宏观指标方面，VIX恐慌指数现价14.82，近5日下跌27.28%，RSI14为38.5；10年期美债收益率现价5.03%，RSI14为55.8，MACD出现金叉。",
+    "market_overview": "美股主要指数 ETF 短期反弹，SPY 近5日 +2.93% 且 MACD 金叉并站上 SMA50/SMA200，RSI 56.8 属正常偏多；QQQ 近5日 +2.02% 但 SMA50 位于 SMA200 下方仍呈死叉，趋势判定为中性。加密板块整体承压，加密总市值 1.79T USD、24h -5.17%，恐慌贪婪指数 16 处极度恐慌，BTC 在 49362.43 美元、近5日 +9.73% 的反弹中仍位于 SMA50 56076.93 与 SMA200 68384 之下，空头排列未扭转。中概分化，PDD、JD 近5日 +4.45% 与 +3.64% 并出现 MACD 金叉，BABA 与 0700.HK 仍受 SMA50/SMA200 压制。商品外汇偏弱，WTI 原油 MACD 死叉且 50/200 死叉，美元指数 106.12 呈多头排列但 MACD 出现死叉，VIX 14.82 近5日 -27.28% 显示波动率快速回落。",
     "watchlist": [
       {
         "symbol": "META",
         "display_name": "Meta (META)",
         "stance": "偏上行",
-        "rationale": "现价736.89位于SMA20（672.08）、SMA50（648.9）和SMA200（629.67）之上，呈多头排列；RSI14为68.6，接近超买区但尚未触发；MACD为25.2388，高于信号线16.3083，红柱扩张；近5日上涨4.7%，距52周高点仅-5.51%。"
+        "rationale": "价格 736.89 高于 SMA20 672.08、SMA50 648.9 与 SMA200 629.67，呈多头排列；MACD 25.2388 明显高于信号 16.3083、红柱为正，近5日 +4.7%，距52周高点仅 -5.51%，RSI 68.6 已接近超买区间，技术状态整体偏强。"
       },
       {
-        "symbol": "NVDA",
-        "display_name": "Nvidia (NVDA)",
+        "symbol": "BTC-USD",
+        "display_name": "比特币 (BTC-USD)",
         "stance": "偏下行",
-        "rationale": "现价141.83低于SMA50（167.21）和SMA200（198.07），呈空头排列；RSI14为47.4，弱于中性线；MACD为-7.6523，虽高于信号线-11.1357，但绝对值仍为负；距52周高点-41.72%，近1日仅上涨0.72%。"
+        "rationale": "价格 49362.43 低于 SMA50 56076.93 与 SMA200 68384，呈空头排列；MACD -2025.0065、信号 -3224.9584 仍为负值，距52周高点 -49.56%，RSI 47.9 位于中线下方，虽然近5日 +9.73% 出现反弹，但趋势判定仍为 bearish。"
       },
       {
         "symbol": "PDD",
         "display_name": "拼多多 (PDD)",
         "stance": "偏上行",
-        "rationale": "现价90.13位于SMA20（87.82）和SMA50（83.65）之上，并略高于SMA200（87.46）；RSI14为59.6，处于中性偏强区间；MACD为1.5219，略高于信号线1.5106，刚刚形成金叉；近5日上涨4.45%。"
+        "rationale": "价格 90.13 站上 SMA20 87.82、SMA50 83.65 及 SMA200 87.46，MACD 1.5219 刚高于信号 1.5106 形成金叉，RSI 59.6 中性偏强，近5日 +4.45%，距52周高点 -28.1%，指标组合偏多。"
       },
       {
-        "symbol": "BTC-USD",
-        "display_name": "Bitcoin (BTC-USD)",
-        "stance": "中性",
-        "rationale": "现价49,303.85高于SMA20（46,869.16），但低于SMA50（56,604.62）和SMA200（68,445.41），呈空头排列；RSI14为49.1，接近50；MACD为-2339.17，高于信号线-3524.95；近5日上涨6.24%，但距52周高点-49.62%。"
+        "symbol": "NVDA",
+        "display_name": "英伟达 (NVDA)",
+        "stance": "偏下行",
+        "rationale": "价格 141.83 低于 SMA50 167.21 与 SMA200 198.07，呈空头排列；MACD -7.6523、信号 -11.1357 全为负值，RSI 47.4 位于弱势区间，距52周高点 -41.72%，虽然近5日 +2.95% 反弹，但趋势读数仍为 bearish。"
       },
       {
         "symbol": "DX-Y.NYB",
-        "display_name": "美元指数 DXY (DX-Y.NYB)",
+        "display_name": "美元指数 DXY",
         "stance": "中性",
-        "rationale": "现价106.12高于SMA20（105.42）、SMA50（103.69）和SMA200（100.85），呈多头排列；RSI14为62.8，偏强；但MACD为0.7579，略低于信号线0.7832，出现死叉；距52周高点仅-0.49%，接近52周高位。"
+        "rationale": "价格 106.12 位于 SMA20 105.42、SMA50 103.69、SMA200 100.85 之上，属多头排列且 RSI 62.8 接近超买；但 MACD 0.7579 低于信号 0.7832 出现死叉，近5日仅 +0.07%、距52周高点 -0.49%，动能信号出现分歧。"
       }
     ],
-    "risk_caveat": "以上内容仅为基于公开行情数据的技术指标读数与形态描述，不代表任何投资建议，也不构成买卖依据。过去走势不代表未来表现，指标存在滞后性与失效可能，市场受多因素影响；仅供技术指标解读参考。",
+    "risk_caveat": "本报告仅基于公开行情数据计算的技术指标解读，不构成投资建议；过去走势不代表未来表现，指标读数可能出现背离或失效，仅供技术指标解读参考。",
     "tickers": [
       {
         "symbol": "SPY",
@@ -381,18 +381,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 49303.85,
-        "pct1Day": 0.2365517976931195,
-        "pct5Day": 6.243807670357454,
-        "pct52WeekHigh": -49.61828355844947,
-        "pct52WeekLow": 20.653715880973756,
-        "sma20": 46869.16484375,
-        "sma50": 56604.62171875,
-        "sma200": 68445.409921875,
-        "rsi14": 49.147540393208295,
-        "macd": -2339.1651418121546,
-        "macdSignal": -3524.9463623863244,
-        "macdHistogram": 1185.7812205741698,
+        "currentPrice": 49362.43,
+        "pct1Day": -0.9902471713725637,
+        "pct5Day": 9.732523815155734,
+        "pct52WeekHigh": -49.558422899512166,
+        "pct52WeekLow": 20.797069689577093,
+        "sma20": 47016.8388671875,
+        "sma50": 56076.93171875,
+        "sma200": 68384.0031640625,
+        "rsi14": 47.88773908281387,
+        "macd": -2025.006490397027,
+        "macdSignal": -3224.958387988465,
+        "macdHistogram": 1199.951897591438,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -408,18 +408,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 1577.59,
-        "pct1Day": -0.6445741136240332,
-        "pct5Day": 6.186825163933431,
-        "pct52WeekHigh": -53.57158633704599,
-        "pct52WeekLow": 26.660960357260677,
-        "sma20": 1483.0038635253907,
-        "sma50": 1649.5568481445312,
-        "sma200": 2034.934617919922,
-        "rsi14": 52.28757234037333,
-        "macd": -21.36360328687374,
-        "macdSignal": -52.667910598802365,
-        "macdHistogram": 31.304307311928625,
+        "currentPrice": 1580.13,
+        "pct1Day": -0.484606833309494,
+        "pct5Day": 6.357791343939903,
+        "pct52WeekHigh": -53.49683423370868,
+        "pct52WeekLow": 26.86489093447495,
+        "sma20": 1483.1308654785157,
+        "sma50": 1649.6076489257812,
+        "sma200": 2034.9473181152343,
+        "rsi14": 52.52669046891154,
+        "macd": -21.160979088155955,
+        "macdSignal": -52.62738575905881,
+        "macdHistogram": 31.466406670902856,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -435,18 +435,18 @@
         "group": "crypto",
         "currency": "USD",
         "exchangeName": "CCC",
-        "currentPrice": 59.91,
-        "pct1Day": -2.3651252380328684,
-        "pct5Day": 3.2811955461309723,
-        "pct52WeekHigh": -59.57926269768446,
-        "pct52WeekLow": 13.030527487114965,
-        "sma20": 58.465447998046876,
-        "sma50": 67.19230255126953,
-        "sma200": 84.93424680709839,
-        "rsi14": 45.28724602307911,
-        "macd": -2.107926516378413,
-        "macdSignal": -3.3077225382277016,
-        "macdHistogram": 1.1997960218492887,
+        "currentPrice": 59.97,
+        "pct1Day": -2.2673436909502738,
+        "pct5Day": 3.3846318962022144,
+        "pct52WeekHigh": -59.538781238192904,
+        "pct52WeekLow": 13.143685122086508,
+        "sma20": 58.468448066711424,
+        "sma50": 67.19350257873535,
+        "sma200": 84.93454681396484,
+        "rsi14": 45.40450820641918,
+        "macd": -2.1031400820418114,
+        "macdSignal": -3.306765251360381,
+        "macdHistogram": 1.2036251693185696,
         "trend": "bearish",
         "rsiState": "normal",
         "signals": [
@@ -752,13 +752,13 @@
       "timestamp": "2026-12-27T00:00:00.000Z"
     },
     "crypto_global": {
-      "totalMarketCapUsd": 1789895532794.197,
-      "total24hVolumeUsd": 37787936559.701675,
-      "marketCapChangePct24h": -5.3332978239221625,
-      "btcDominance": 55.296062663568875,
-      "ethDominance": 10.762977441807855,
+      "totalMarketCapUsd": 1792394376360.3362,
+      "total24hVolumeUsd": 37281283225.40095,
+      "marketCapChangePct24h": -5.173889593088386,
+      "btcDominance": 55.33206084440345,
+      "ethDominance": 10.7687421085684,
       "activeCryptocurrencies": 20558
     },
-    "generated_at": "2026-12-27T00:00:16.744Z"
+    "generated_at": "2026-12-27T00:38:47.289Z"
   }
 }
