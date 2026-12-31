@@ -1,3 +1,4 @@
+import { fetchAaveReserve } from "./aave-reserve";
 import { fetchAttentionVc } from "./attentionvc";
 import { fetchGithubTrending } from "./github-trending";
 import { fetchHackerNews } from "./hackernews";
@@ -12,6 +13,7 @@ import type { RawArticle, SourceDef } from "./types";
  * Add a new branch here when introducing a non-RSS fetcher.
  */
 export async function fetchSource(source: SourceDef): Promise<RawArticle[]> {
+  if (source.id === "aave-usdc-base") return fetchAaveReserve(source);
   if (source.id === "hackernews") return fetchHackerNews(source.id);
   if (source.id === "github-trending") return fetchGithubTrending(source.id);
   if (source.id === "v2ex-hot") return fetchV2ex(source.id);

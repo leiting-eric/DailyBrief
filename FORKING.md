@@ -54,6 +54,18 @@ Workflow:
 
 For **non-RSS source types** (custom JSON API, scraping), create a new file in `lib/sources/`, export a `fetchXxx(sourceId)` function returning `RawArticle[]`, then add a branch in [`lib/sources/dispatch.ts`](lib/sources/dispatch.ts) so `type: "api"` or `type: "scrape"` entries route there.
 
+### Try a keyless finance API
+
+Set `enabled` to `true` for `aave-usdc-base` in `sources.config.json` and run
+`npm run dry-run`. Look for one item from that source. It shows the USDC supply
+APY and variable borrow APR on Aave Base, with the observation time preserved
+in the report. The [reserve page](https://www.bitpont.com/earn/base/aave/usdc/)
+shows the latest values, which may have changed since the report was generated.
+
+The source is off by default. When enabled it requests one public snapshot
+from Bitpont without an account or wallet. Missing rates or an observation
+older than 15 minutes produce a source failure and leave the other feeds running.
+
 ## Rename L1 tabs / change order
 
 [`lib/output/render.ts`](lib/output/render.ts):
